@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Rehan 👋
 
-<!--
-**ImperialSchool/ImperialSchool** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Computer Science, Cybersecurity, and IT student.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Recently completed A Levels and preparing for university
+* Interested in Cybersecurity, Networking, and Software Development
+* Enjoy learning through hands-on projects and practical problem solving
+* Building programming and cybersecurity skills through independent study
+
+## Currently Learning
+
+* Harvard CS50
+* Python Programming
+* Cybersecurity Fundamentals
+
+## Projects
+
+* Portfolio Website (In Progress)
+* Password Strength Checker (Planned)
+* Cybersecurity Tool (Planned)
+
+## Goals
+
+* Complete CS50
+* Build a strong GitHub portfolio
+* Develop cybersecurity and programming skills
+* Pursue a degree in Computer Science or Cybersecurity
+
+## GitHub
+
+github.com/ImperialSchool
+
